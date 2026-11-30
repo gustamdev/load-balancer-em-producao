@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+
+# Resultados de rodadas de carga ficam versionados de propósito:
+# são o material que embasa as tabelas do README (poucos KB em JSON).
+# Se o volume crescer muito, mover para data/runs/*.json aqui.

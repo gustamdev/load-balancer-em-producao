@@ -1,0 +1,21 @@
+{
+  "estrategia": "consistent_hashing",
+  "total_requisicoes": 400,
+  "sucesso": 397,
+  "falhas": 3,
+  "taxa_erro_pct": 0.75,
+  "latencia_p50_ms": 67.93,
+  "latencia_p95_ms": 217.3,
+  "latencia_p99_ms": 229.66,
+  "latencia_media_ms": 87.7,
+  "throughput_rps": 63.44,
+  "distribuicao_por_backend": {
+    "b1-rapido": 96,
+    "b5-instavel": 88,
+    "b2-rapido": 81,
+    "b3-medio": 72,
+    "b4-lento": 60
+  },
+  "total_retentativas": 28,
+  "duracao_total_s": 6.306
+}

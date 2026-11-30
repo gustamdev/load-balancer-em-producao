@@ -1,0 +1,21 @@
+{
+  "estrategia": "random",
+  "total_requisicoes": 300,
+  "sucesso": 300,
+  "falhas": 0,
+  "taxa_erro_pct": 0.0,
+  "latencia_p50_ms": 70.91,
+  "latencia_p95_ms": 212.37,
+  "latencia_p99_ms": 287.41,
+  "latencia_media_ms": 94.27,
+  "throughput_rps": 54.07,
+  "distribuicao_por_backend": {
+    "b3-medio": 68,
+    "b5-instavel": 52,
+    "b2-rapido": 72,
+    "b1-rapido": 51,
+    "b4-lento": 57
+  },
+  "total_retentativas": 21,
+  "duracao_total_s": 5.548
+}

@@ -1,0 +1,21 @@
+{
+  "estrategia": "weighted_round_robin",
+  "total_requisicoes": 400,
+  "sucesso": 400,
+  "falhas": 0,
+  "taxa_erro_pct": 0.0,
+  "latencia_p50_ms": 48.64,
+  "latencia_p95_ms": 213.21,
+  "latencia_p99_ms": 218.68,
+  "latencia_media_ms": 77.94,
+  "throughput_rps": 64.46,
+  "distribuicao_por_backend": {
+    "b2-rapido": 118,
+    "b1-rapido": 119,
+    "b5-instavel": 50,
+    "b3-medio": 58,
+    "b4-lento": 55
+  },
+  "total_retentativas": 14,
+  "duracao_total_s": 6.205
+}

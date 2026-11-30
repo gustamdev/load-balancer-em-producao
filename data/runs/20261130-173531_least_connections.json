@@ -1,0 +1,21 @@
+{
+  "estrategia": "least_connections",
+  "total_requisicoes": 400,
+  "sucesso": 399,
+  "falhas": 1,
+  "taxa_erro_pct": 0.25,
+  "latencia_p50_ms": 44.69,
+  "latencia_p95_ms": 200.61,
+  "latencia_p99_ms": 217.79,
+  "latencia_media_ms": 62.25,
+  "throughput_rps": 60.46,
+  "distribuicao_por_backend": {
+    "b1-rapido": 166,
+    "b2-rapido": 116,
+    "b3-medio": 52,
+    "b5-instavel": 38,
+    "b4-lento": 27
+  },
+  "total_retentativas": 10,
+  "duracao_total_s": 6.616
+}

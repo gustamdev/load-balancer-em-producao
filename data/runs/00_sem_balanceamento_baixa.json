@@ -1,0 +1,17 @@
+{
+  "estrategia": "sem_balanceamento_10rps",
+  "total_requisicoes": 80,
+  "sucesso": 80,
+  "falhas": 0,
+  "taxa_erro_pct": 0.0,
+  "latencia_p50_ms": 107.18,
+  "latencia_p95_ms": 117.17,
+  "latencia_p99_ms": 118.8,
+  "latencia_media_ms": 107.83,
+  "throughput_rps": 9.74,
+  "distribuicao_por_backend": {
+    "unico": 80
+  },
+  "total_retentativas": 0,
+  "duracao_total_s": 8.213
+}
